@@ -3,9 +3,16 @@
 This Siri Shortcut lets you know:
 > “When is the next train from [Origin] to Tottenville Direction?”
 
-and instantly get how many minutes away the next Staten Island Railway local train is — based on real timetable data.
+and instantly get how many minutes away the next Staten Island Railway local train is ;based on real timetable data.
 
 ---
+##### Updated new!!!! March 2026
+Fully offline no need Json file
+Click the iCloud link and install shortcut.
+Add it to the home screen.
+Thats All!
+<https://www.icloud.com/shortcuts/fcd739186fb14861b1d4b52aa94b8b7f>
+
 
 ## 🔧 Features
 - Supports **weekday, Saturday, and Sunday** schedules.
